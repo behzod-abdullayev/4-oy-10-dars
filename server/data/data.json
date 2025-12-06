@@ -1,46 +1,44 @@
 [
     {
-        "name": "javohir",
-        "age": 24,
+        "id": "0f25cad9-9c6b-4a76-901b-3fdc064a93b9",
+        "name": "usain bolt",
+        "age": "39",
         "occupation": "runner",
-        "speed": "10.57 seconds for 100 meters"
+        "speed": "9.58 seconds for 100 meters"
     },
     {
-        "name": "javohir",
-        "age": 24,
+        "id": "1d53ce6d-36f4-495a-a89f-14bed200553a",
+        "name": "usain bolt",
+        "age": "39",
         "occupation": "runner",
-        "speed": "10.57 seconds for 100 meters"
+        "speed": "9.58 seconds for 100 meters"
     },
     {
-        "name": "javohir",
-        "age": 24,
+        "id": "ddffe0c9-a8ab-43d1-8b58-b7162575d183",
+        "name": "usain bolt",
+        "age": "39",
         "occupation": "runner",
-        "speed": "10.57 seconds for 100 meters"
+        "speed": "9.58 seconds for 100 meters"
     },
     {
-        "name": "javohir",
-        "age": 24,
+        "id": "5375cf2d-ba7d-44c3-aa08-371e554dce54",
+        "name": "usain bolt",
+        "age": "39",
         "occupation": "runner",
-        "speed": "10.57 seconds for 100 meters"
+        "speed": "9.58 seconds for 100 meters"
     },
     {
-        "name": "javohir",
-        "age": 24,
+        "id": "e28acf36-1386-424b-8cfa-5214dae22dab",
+        "name": "usain bolt",
+        "age": "39",
         "occupation": "runner",
-        "speed": "10.57 seconds for 100 meters"
+        "speed": "9.58 seconds for 100 meters"
     },
     {
-        "id": "3443952b-26a3-4adb-b6c4-795a8959b51c",
-        "name": "",
-        "age": 0,
-        "occupation": "",
-        "speed": ""
-    },
-    {
-        "id": "dae45536-c2a7-45c4-8474-55e909be8fc8",
-        "name": "",
-        "age": 0,
-        "occupation": "",
-        "speed": ""
+        "id": "b4df173f-710a-4522-aa55-82691f91b640",
+        "name": "usain bolt",
+        "age": "39",
+        "occupation": "runner",
+        "speed": "9.58 seconds for 100 meters"
     }
 ]
