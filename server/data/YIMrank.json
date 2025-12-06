@@ -1,0 +1,50 @@
+[
+    {
+        "id": "e6554ccf-fa3e-4012-949b-71d7500bdb43",
+        "name": "kazakhstan",
+        "population": "20.6 mln",
+        "GDP": "288-301 billion $",
+        "PPP": "904 billion $",
+        "rank": "1"
+    },
+    {
+        "id": "659fca35-f105-4528-8354-cfa3d8adc00c",
+        "name": "uzbekistan",
+        "population": "38.0 mln",
+        "GDP": "≈ 140 billion $",
+        "PPP": "≈ 508 billion $",
+        "rank": "2"
+    },
+    {
+        "id": "55d6e44e-1761-4ab8-8336-670627a9f413",
+        "name": "turkmenistan",
+        "population": "7.5 mln",
+        "GDP": "≈ 89 billion $",
+        "PPP": "≈ 186 billion $",
+        "rank": "3"
+    },
+    {
+        "id": "ac878938-5eba-4ea4-a268-ffd3595654c6",
+        "name": "afghanistan",
+        "population": "42.5 mln",
+        "GDP": "≈ 14 billion $",
+        "PPP": "≈ 88 billion $",
+        "rank": "4"
+    },
+    {
+        "id": "0b31aee8-3cb4-4cf5-ba42-aa8f7ba8ae2a",
+        "name": "kyrgyzstan",
+        "population": "7.3 mln",
+        "GDP": "≈ 21 billion $",
+        "PPP": "≈ 64 billion $",
+        "rank": "5"
+    },
+    {
+        "id": "c60ee4d2-ddf7-481d-8ec1-5057723e7757",
+        "name": "tajikistan",
+        "population": "10.6 mln",
+        "GDP": "≈ 17 billion $",
+        "PPP": "≈ 63 billion $",
+        "rank": "6"
+    }
+]

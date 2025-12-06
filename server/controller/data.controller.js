@@ -117,10 +117,139 @@ const deleteRunner = (req, res) => {
   }
 };
 
+//                                                          qoshimcha  
+
+const getAllYIM = async (req, res) => {
+  try {
+    const YIM = read_file("YIMrank.json");
+    res.status(200).json(YIM);
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+// get one
+
+const getOneYIM = async (req, res) => {
+  try {
+    const { id } = req.params;
+    const YIM = read_file("YIMrank.json");
+    const foundYIM = YIM.find((item) => item.id === id);
+
+    if (!foundYIM) {
+      return res.status(404).json({
+        message: "YIM not found",
+      });
+    }
+    res.status(200).json(foundYIM);
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+//post
+
+const addYIM = async (req, res) => {
+  try {
+    const { name, population, GDP, PPP, rank} = req.body;
+    const fileData = read_file("YIMrank.json");
+    fileData.push({
+      id: v4(),
+      name,
+      population,
+      GDP,
+      PPP,
+      rank
+    });
+
+    write_file("YIMrank.json", fileData);
+    res.status(201).json({
+      message: "added new YIM",
+    });
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+//put
+
+const updateYIM = async (req, res) => {
+  try {
+    const { name, population, GDP, PPP, rank} = req.body;
+    const { id } = req.params;
+    const YIM = read_file("YIMrank.json");
+    const foundYIM = YIM.find((item) => item.id === id);
+    if (!foundYIM) {
+      return res.status(404).json({
+        message: "YIM not found",
+      });
+    }
+    YIM.forEach((item) => {
+      if (item.id === id) {
+        item.name = name ? name : item.name;
+        item.population = population ? population : item.population;
+        item.GDP = GDP ? GDP : item.GDP;
+        item.PPP = PPP ? PPP : item.PPP;
+        item.rank = rank ? rank : item.rank;
+      }
+    });
+
+    write_file("YIMrank.json", YIM);
+    res.status(200).json({
+      message: "updated",
+    });
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+//delete
+
+const deleteYIM = async (req, res) => {
+  try {
+    const { id } = req.params;
+    const YIM = read_file("YIMrank.json");
+    const foundYIM = YIM.find((item) => item.id === id);
+    if (!foundYIM) {
+      return res.status(404).json({
+        message: "YIM not found",
+      });
+    }
+    YIM.forEach((item, idx) => {
+      if (item.id === id) {
+        YIM.splice(idx, 1);
+      }
+    });
+
+    write_file("YIMrank.json", YIM);
+    res.status(200).json({
+      message: "deleted",
+    });
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+
 module.exports = {
   getAllRunners,
   getOneRunner,
   addRunner,
   updateRunner,
   deleteRunner,
+  getAllYIM,
+  getOneYIM,
+  addYIM,
+  updateYIM,
+  deleteYIM
 };
