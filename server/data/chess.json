@@ -1,0 +1,42 @@
+[
+  {
+    "id": "094fa4c7-ae0d-411e-88b8-185de1e0f901",
+    "name": "magnus carlsen",
+    "age": "35 years old",
+    "fide": "2840 rating",
+    "GM": "at 13 years old",
+    "rank": "1"
+  },
+  {
+    "id": "53555ddd-31c3-4ce0-938a-e7100bac3f3c",
+    "name": "hikaru nakamura",
+    "age": "37 years old",
+    "fide": "2810 rating",
+    "GM": "at 15 years old",
+    "rank": "2"
+  },
+  {
+    "id": "4845adef-bfdd-4df0-a68b-b48204105b58",
+    "name": "fabiano caruana",
+    "age": "34 years old",
+    "fide": "2795 rating",
+    "GM": "at 14 years old",
+    "rank": "3"
+  },
+  {
+    "id": "8f3465b3-4a7c-4e18-b165-12c157785871",
+    "name": "nodirbek abdusattorov",
+    "age": "21 years old",
+    "fide": " 2771 rating",
+    "GM": "at 13 years old",
+    "rank": "7"
+  },
+  {
+    "id": "f50fdc0e-fe72-4188-be57-b834c4c769fc",
+    "name": "javokhir sindarov",
+    "age": "20 years old",
+    "fide": " 2722 rating",
+    "GM": "at 14 years old",
+    "rank": "25"
+  }
+]

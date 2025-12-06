@@ -240,6 +240,129 @@ const deleteYIM = async (req, res) => {
   }
 };
 
+//                                   chess
+ //get
+const getAllchess = async (req, res) => {
+  try {
+    const chess = read_file("chess.json");
+    res.status(200).json(chess);
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+// get one
+
+const getOnechess = async (req, res) => {
+  try {
+    const { id } = req.params;
+    const chess = read_file("chess.json");
+    const foundchess = chess.find((item) => item.id === id);
+
+    if (!foundchess) {
+      return res.status(404).json({
+        message: "chess not found",
+      });
+    }
+    res.status(200).json(foundchess);
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+//post
+
+const addchess = async (req, res) => {
+  try {
+    const { name, age, fide, GM, rank} = req.body;
+    const fileData = read_file("chess.json");
+    fileData.push({
+      id: v4(),
+      name,
+      age,
+      fide,
+      GM,
+      rank
+    });
+
+    write_file("chess.json", fileData);
+    res.status(201).json({
+      message: "added new chess",
+    });
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+//put
+
+const updatechess = async (req, res) => {
+  try {
+    const { name, age, fide, GM, rank} = req.body;
+    const { id } = req.params;
+    const chess = read_file("chess.json");
+    const foundchess = chess.find((item) => item.id === id);
+    if (!foundchess) {
+      return res.status(404).json({
+        message: "chess not found",
+      });
+    }
+    chess.forEach((item) => {
+      if (item.id === id) {
+        item.name = name ? name : item.name;
+        item.age = age ? age : item.population;
+        item.fide = fide ? fide : item.fide;
+        item.GM = GM ? GM : item.GM;
+        item.rank = rank ? rank : item.rank;
+      }
+    });
+
+    write_file("chess.json", chess);
+    res.status(200).json({
+      message: "updated",
+    });
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+//delete
+
+const deletechess = async (req, res) => {
+  try {
+    const { id } = req.params;
+    const chess = read_file("chess.json");
+    const foundchess = chess.find((item) => item.id === id);
+    if (!foundchess) {
+      return res.status(404).json({
+        message: "chess not found",
+      });
+    }
+    chess.forEach((item, idx) => {
+      if (item.id === id) {
+        chess.splice(idx, 1);
+      }
+    });
+
+    write_file("chess.json", chess);
+    res.status(200).json({
+      message: "deleted",
+    });
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
 
 module.exports = {
   getAllRunners,
@@ -251,5 +374,10 @@ module.exports = {
   getOneYIM,
   addYIM,
   updateYIM,
-  deleteYIM
+  deleteYIM,
+  getAllchess,
+  getOnechess,
+  addchess,
+  updatechess,
+  deletechess
 };

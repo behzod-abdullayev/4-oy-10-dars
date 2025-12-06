@@ -1,5 +1,5 @@
 const {Router} = require("express")
-const { getAllRunners, getOneRunner, addRunner, updateRunner, deleteRunner, getAllYIM, getOneYIM, addYIM, updateYIM, deleteYIM} = require("../controller/data.controller")
+const { getAllRunners, getOneRunner, addRunner, updateRunner, deleteRunner, getAllYIM, getOneYIM, addYIM, updateYIM, deleteYIM, getAllchess, getOnechess, addchess, updatechess, deletechess} = require("../controller/data.controller")
 
 const dataRouter = Router()
 
@@ -17,6 +17,12 @@ dataRouter.post("/add_YIM", addYIM)
 dataRouter.put("/update_YIM/:id", updateYIM)
 dataRouter.delete("/delete_YIM/:id", deleteYIM)
 
+
+dataRouter.get("/get_all_chess", getAllchess)
+dataRouter.get("/get_one_chess/:id", getOnechess)
+dataRouter.post("/add_chess", addchess)
+dataRouter.put("/update_chess/:id", updatechess)
+dataRouter.delete("/delete_chess/:id", deletechess)
 
 
 module.exports = dataRouter
