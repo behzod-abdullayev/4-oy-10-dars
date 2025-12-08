@@ -316,7 +316,7 @@ const updatechess = async (req, res) => {
     chess.forEach((item) => {
       if (item.id === id) {
         item.name = name ? name : item.name;
-        item.age = age ? age : item.population;
+        item.age = age ? age : item.age;
         item.fide = fide ? fide : item.fide;
         item.GM = GM ? GM : item.GM;
         item.rank = rank ? rank : item.rank;
